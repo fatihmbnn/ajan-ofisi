@@ -109,3 +109,7 @@ pnpm tauri dev
 **Sessiz geliştirme:** `AJAN_OFISI_QUIET=1 pnpm tauri dev --no-watch` uygulamayı pencere açmadan tepside başlatır.
 
 Belgeler: [proje dokümanı](docs/PROJE_DOKUMANI.md), [ilerleme](docs/ILERLEME.md), [kararlar](docs/KARARLAR.md).
+
+## Lisans
+
+[MIT](LICENSE). Kodu, çizimleri ve sesleri telif ve lisans metnini koruyarak serbestçe kullanabilir, değiştirebilir ve dağıtabilirsin.

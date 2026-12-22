@@ -3,6 +3,7 @@ name = "ajan-ofisi"
 version = "0.1.1"
 description = "Ajan Ofisi - live isometric view of Claude Code sessions"
 authors = ["fatihmbnn"]
+license = "MIT"
 edition = "2024"
 default-run = "ajan-ofisi"
 
