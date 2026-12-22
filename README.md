@@ -1,6 +1,6 @@
 # Ajan Ofisi
 
-Bilgisayarındaki tüm Claude Code oturumlarını izometrik, pixel-art bir ofiste canlı gösteren Windows masaüstü uygulaması. Her proje bir oda, her oturum bir karakter: dosya okuyunca kitaplığa, test çalıştırınca test tezgâhına yürür; onay isteyince el kaldırır, alt ajanlar küçük çalışanlar olarak gelir, iş bitince rapor kağıdı bırakır.
+Bilgisayarındaki tüm Claude Code oturumlarını izometrik, pixel-art bir ofiste canlı gösteren masaüstü uygulaması (Windows, Linux, macOS). Her proje bir oda, her oturum bir karakter: dosya okuyunca kitaplığa, test çalıştırınca test tezgâhına yürür; onay isteyince el kaldırır, alt ajanlar küçük çalışanlar olarak gelir, iş bitince rapor kağıdı bırakır.
 
 Her şey yerel çalışır: dış servis, hesap veya ücretli API yok.
 
@@ -9,6 +9,8 @@ Her şey yerel çalışır: dış servis, hesap veya ücretli API yok.
 | Oda | Alt ajanlar |
 |---|---|
 | ![Oda](docs/ekran/oda.png) | ![Alt ajanlar](docs/ekran/alt-ajanlar.png) |
+| **Lobi** | **Ajanlar** |
+| ![Lobi](docs/ekran/lobi.png) | ![Ajanlar](docs/ekran/ajanlar.png) |
 | **Başarımlar** | **Kullanım** |
 | ![Başarımlar](docs/ekran/basarimlar.png) | ![Kullanım](docs/ekran/kullanim.png) |
 
@@ -17,6 +19,8 @@ Her şey yerel çalışır: dış servis, hesap veya ücretli API yok.
 - **Canlı ofis:** projeler oda, oturumlar karakter. Karakterler yaptıkları işe göre istasyona yürür (kitaplık, arama dolabı, beyaz tahta, test tezgâhı, sunucu, büyük ekran…), durum balonları Türkçe.
 - **Seni bekleyenler:** onay isteyen oturumlar listede, Windows bildirimi, kırmızı vinyet; kamera o odaya kayar.
 - **Alt ajanlar:** her subagent küçük bir karakter; fareyle patronun üstüne gelince ekip çizgileri, bitince masaya rapor kağıdı.
+- **Lobi molası:** boşta kalan ajanlar lobiye iner, kanepede oturur, birbirleriyle sohbet eder; yeni iş gelince odalarına döner.
+- **Ajanlar ekranı:** kurulu bütün alt ajanlar, ne işe yaradıkları, son 30 gündeki kullanımları ve son görevleri.
 - **Takılı ajan uyarısı:** uzun süren araç çağrısı, cevapsız istek, hata serisi (eşikler ayarlanabilir).
 - **Kullanım raporu:** gün / 7 / 30 gün token, proje tablosu, ısı haritası; odalarda bugünün token panosu ve bağlam çöp kutusu.
 - **Proje panoları:** `ILERLEME.md`'den faz durumu ve git dalı; commit'te zil, push'ta roket, faz bitince kutlama.
